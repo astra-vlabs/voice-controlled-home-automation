@@ -1,0 +1,6 @@
+# Host-side Python deps for the Smart Home system.
+pyserial        # serial link to the Arduino (app.py CLI + main.py server)
+flask           # HTTP server (main.py) the Flutter app talks to
+flask-cors      # allow the mobile app's cross-origin requests
+vosk            # offline speech recognition for the app.py 'listen' CLI mode
+sounddevice     # microphone capture for the app.py 'listen' CLI mode
